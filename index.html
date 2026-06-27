@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToneAndTrace — Premium Web & Digital Solutions</title>
+  <meta name="description" content="ToneAndTrace is a passionate digital studio turning brands into memorable digital experiences. Web development, UI/UX design & digital invitations at the best price.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+</head>
+<body>
+
+  <!-- Golden Particle Canvas -->
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- ── NAVIGATION ─────────────────────────────────────────── -->
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="ToneAndTrace Home">
+        <img src="assets/logo.webp" alt="ToneAndTrace" width="1024" height="558">
+      </a>
+      <div class="nav-links">
+        <a href="index.html"    class="nav-link">Home</a>
+        <a href="about.html"   class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="motive.html"  class="nav-link">Why We Exist</a>
+        <a href="process.html" class="nav-link">Process</a>
+      </div>
+      <a href="contact.html" class="btn btn-gold nav-cta">
+        <span>Get a Quote</span><i class="fa-solid fa-arrow-right"></i>
+      </a>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-overlay" aria-hidden="true"></div>
+  <div class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html"    class="nav-link">Home</a>
+    <a href="about.html"   class="nav-link">About</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="motive.html"  class="nav-link">Why We Exist</a>
+    <a href="process.html" class="nav-link">Process</a>
+    <a href="contact.html" class="btn btn-gold" style="margin-top:12px;">Get a Quote</a>
+  </div>
+
+  <!-- ── HERO ───────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="assets/hero-illustration.webp" alt="" class="hero-bg-img" aria-hidden="true" width="1376" height="768">
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="hero-eyebrow-dot"></span>
+          <span>Next-Gen Digital Studio</span>
+        </div>
+        <h1 class="display hero-title reveal">
+          We turn brands into<br>
+          <span class="text-gradient">digital experiences</span><br>
+          people remember.
+        </h1>
+        <p class="hero-desc reveal reveal-delay-1">
+          ToneAndTrace is a passionate creative studio building high-performance websites, intuitive UI/UX designs, and elegant digital invitations — at the best price, always.
+        </p>
+        <div class="hero-actions reveal reveal-delay-2">
+          <a href="services.html" class="btn btn-gold btn-lg">
+            <span>Explore Services</span><i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="contact.html" class="btn btn-outline btn-lg">Free Consultation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BRAND BANNER ───────────────────────────────────────── -->
+  <div class="brand-banner reveal">
+    <div class="container">
+      <div class="brand-banner-inner">
+        <img src="assets/logo.webp" alt="ToneAndTrace Logo Banner" width="1024" height="558" loading="lazy">
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SERVICES PREVIEW ───────────────────────────────────── -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header text-center">
+        <p class="section-tag">What We Do</p>
+        <h2 class="headline reveal">Our Core <span class="text-gradient">Services</span></h2>
+        <div class="ornament-line ornament-line-center"><span class="caption text-gold">Excellence in Every Pixel</span></div>
+        <p class="subtitle reveal reveal-delay-1">From your first wireframe to your live launch — we handle it all with precision, passion, and the best price in the market.</p>
+      </div>
+      <div class="services-grid">
+        <div class="glass-card service-card reveal" data-tilt>
+          <div class="service-icon icon-gold"><i class="fa-solid fa-code"></i></div>
+          <h3>Web Development</h3>
+          <p>Lightning-fast, responsive, and SEO-ready custom websites for startups, shops, and organizations. Built to perform and built to convert.</p>
+          <a href="services.html#web-dev" class="read-more">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="glass-card service-card reveal reveal-delay-1" data-tilt>
+          <div class="service-icon icon-teal"><i class="fa-solid fa-pen-ruler"></i></div>
+          <h3>UI/UX Design</h3>
+          <p>Stunning, user-centered interfaces that delight users and drive engagement. From wireframes to pixel-perfect prototypes — we design with intent.</p>
+          <a href="services.html#uiux" class="read-more">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="glass-card service-card reveal reveal-delay-2" data-tilt>
+          <div class="service-icon icon-amber"><i class="fa-solid fa-envelope-open-text"></i></div>
+          <h3>Digital Invitations</h3>
+          <p>Elegant, interactive digital wedding invitations sharable via WhatsApp. With RSVP forms, live maps, countdown timers, and music.</p>
+          <a href="services.html#invitations" class="read-more">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="glass-card service-card reveal reveal-delay-3" data-tilt>
+          <div class="service-icon icon-indigo"><i class="fa-solid fa-user-tie"></i></div>
+          <h3>Personal Portfolios</h3>
+          <p>Bespoke portfolios for individuals. Choose your style — Professional, Attractive, or Creative — to perfectly showcase your skills, resume, and personality.</p>
+          <a href="services.html#personal-portfolios" class="read-more">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider-gold">
+
+  <!-- ── WHY TONEANDTRACE ───────────────────────────────────── -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header" style="max-width:560px;">
+        <p class="section-tag">Why Choose Us</p>
+        <h2 class="headline reveal">Built on <span class="text-gradient">passion</span> and precision.</h2>
+        <div class="ornament-line"><span></span></div>
+        <p class="subtitle reveal reveal-delay-1">We don't just build websites — we craft digital identities that grow with your brand.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item reveal">
+          <div class="why-num">01</div>
+          <h3>Best Price Guarantee</h3>
+          <p>Premium quality digital products without the premium price tag. We believe great design should be accessible to every business.</p>
+        </div>
+        <div class="why-item reveal reveal-delay-1">
+          <div class="why-num">02</div>
+          <h3>Custom, Not Template</h3>
+          <p>Every project is built from scratch, tailored to your brand. No cookie-cutter WordPress themes. Just clean, performant custom code.</p>
+        </div>
+        <div class="why-item reveal reveal-delay-2">
+          <div class="why-num">03</div>
+          <h3>End-to-End Delivery</h3>
+          <p>From strategy to launch and beyond. We handle design, development, SEO setup, and hand-over with full guidance and support.</p>
+        </div>
+        <div class="why-item reveal reveal-delay-3">
+          <div class="why-num">04</div>
+          <h3>Passionate Team</h3>
+          <p>We are a young, driven team that genuinely cares about your success. Your goals become our goals — and we don't stop until you're thrilled.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider-gold">
+
+  <!-- ── PORTFOLIO PREVIEW ──────────────────────────────────── -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header text-center">
+        <p class="section-tag">Our Work</p>
+        <h2 class="headline reveal">A glimpse of what we <span class="text-gradient">create</span></h2>
+        <div class="ornament-line ornament-line-center"><span class="caption text-gold">Portfolio Highlights</span></div>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card reveal">
+          <img src="assets/portfolio-web.webp" alt="Web Development Portfolio — E-Commerce Website" width="1200" height="896" loading="lazy">
+          <div class="portfolio-card-overlay">
+            <h4>Luxury E-Commerce Website</h4>
+            <span>Web Development</span>
+          </div>
+        </div>
+        <div class="portfolio-card reveal reveal-delay-1">
+          <img src="assets/uiux-mockup.webp" alt="UI/UX Design Portfolio — Dashboard Design" width="1200" height="896" loading="lazy">
+          <div class="portfolio-card-overlay">
+            <h4>Analytics Dashboard UI/UX</h4>
+            <span>UI/UX Design</span>
+          </div>
+        </div>
+        <div class="portfolio-card reveal reveal-delay-2">
+          <img src="assets/wedding-invite.webp" alt="Digital Wedding Invitation Portfolio" width="896" height="1200" loading="lazy">
+          <div class="portfolio-card-overlay">
+            <h4>Digital Wedding Invitation</h4>
+            <span>Digital Invitation</span>
+          </div>
+        </div>
+        <div class="portfolio-card reveal reveal-delay-3">
+          <img src="assets/about-team.webp" alt="Our Studio" width="1200" height="896" loading="lazy">
+          <div class="portfolio-card-overlay">
+            <h4>Our Creative Studio</h4>
+            <span>Behind the Scenes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ───────────────────────────────────────── -->
+  <section class="section-pad bg-surface">
+    <div class="container">
+      <div class="section-header text-center">
+        <p class="section-tag">Client Reviews</p>
+        <h2 class="headline reveal">Trusted by <span class="text-gradient">brands</span> and individuals</h2>
+        <div class="ornament-line ornament-line-center"><span class="caption text-gold">Real Feedback</span></div>
+      </div>
+      <div class="testimonials-grid">
+        <div class="glass-card testimonial-card reveal">
+          <div class="test-quote">“</div>
+          <p class="test-text">ToneAndTrace delivered a stunning custom website that loads instantly. Our sales grew by 40% in the first three months of launch. Highly professional, responsive, and worth every rupee.</p>
+          <div class="test-author">
+            <div class="test-meta">
+              <span class="test-name">Aravind Swamy</span>
+              <span class="test-role">Founder, Aurelia Watches</span>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card testimonial-card reveal reveal-delay-1">
+          <div class="test-quote">“</div>
+          <p class="test-text">Their UI/UX work transformed our messy admin dashboard into a clean, modern analytics platform. The team has a rare combination of incredible visual design taste and robust coding skills.</p>
+          <div class="test-author">
+            <div class="test-meta">
+              <span class="test-name">Elena Rostova</span>
+              <span class="test-role">Product Lead, OmniTrack</span>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card testimonial-card reveal reveal-delay-2">
+          <div class="test-quote">“</div>
+          <p class="test-text">We ordered a digital wedding invitation with an RSVP form and map integration. Our guests were blown away by the cinematic reveal and music! It was so easy to share on WhatsApp.</p>
+          <div class="test-author">
+            <div class="test-meta">
+              <span class="test-name">Siddharth & Priya</span>
+              <span class="test-role">Happy Clients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA BANNER ─────────────────────────────────────────── -->
+  <div class="cta-banner">
+    <div class="container">
+      <h2 class="headline reveal">Ready to go <span class="text-gradient">digital?</span></h2>
+      <p class="subtitle reveal reveal-delay-1">Let's build something extraordinary together. Get a free consultation and quote today — no strings attached.</p>
+      <div class="cta-actions reveal reveal-delay-2">
+        <a href="contact.html" class="btn btn-gold btn-lg">
+          <span>Start Your Project</span><i class="fa-solid fa-rocket"></i>
+        </a>
+        <a href="process.html" class="btn btn-ghost btn-lg">See How We Work</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="assets/logo.webp" alt="ToneAndTrace" width="1024" height="558" loading="lazy">
+          <p>We are a passionate team turning brands into digital experiences that people remember.</p>
+          <div class="footer-socials">
+            <a href="mailto:toneandtrace@gmail.com" class="footer-social-btn" aria-label="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="https://instagram.com/tone_and_trace" target="_blank" rel="noopener" class="footer-social-btn" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/916385035049" target="_blank" rel="noopener" class="footer-social-btn" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="motive.html">Why We Exist</a></li>
+            <li><a href="process.html">Our Process</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#web-dev">Web Development</a></li>
+            <li><a href="services.html#uiux">UI/UX Design</a></li>
+            <li><a href="services.html#invitations">Digital Invitations</a></li>
+            <li><a href="services.html#personal-portfolios">Personal Portfolios</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:toneandtrace@gmail.com">toneandtrace@gmail.com</a></li>
+            <li><a href="tel:+916385035049">+91 63850 35049</a></li>
+            <li><a href="tel:+918610216155">+91 86102 16155</a></li>
+            <li><a href="https://instagram.com/tone_and_trace" target="_blank" rel="noopener">@tone_and_trace</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ToneAndTrace. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="motive.html">Our Mission</a>
+          <a href="process.html">Process</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>

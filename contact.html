@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — ToneAndTrace</title>
+  <meta name="description" content="Get in touch with ToneAndTrace for a free consultation. Reach us via email, WhatsApp, or Instagram. We respond within 24 hours.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- ── NAVIGATION ─────────────────────────────────────────── -->
+  <nav class="site-nav" role="navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo"><img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace"></a>
+      <div class="nav-links">
+        <a href="index.html"    class="nav-link">Home</a>
+        <a href="about.html"   class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="motive.html"  class="nav-link">Why We Exist</a>
+        <a href="process.html" class="nav-link">Process</a>
+      </div>
+      <a href="contact.html" class="btn btn-gold nav-cta"><span>Get a Quote</span><i class="fa-solid fa-arrow-right"></i></a>
+      <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-overlay"></div>
+  <div class="mobile-menu">
+    <a href="index.html"    class="nav-link">Home</a>
+    <a href="about.html"   class="nav-link">About</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="motive.html"  class="nav-link">Why We Exist</a>
+    <a href="process.html" class="nav-link">Process</a>
+    <a href="contact.html" class="btn btn-gold" style="margin-top:12px;">Get a Quote</a>
+  </div>
+
+  <!-- ── CONTACT HERO ───────────────────────────────────────── -->
+  <section class="contact-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i>
+        <span class="text-gold">Contact</span>
+      </div>
+      <p class="section-tag" style="justify-content:center;"><i class="fa-solid fa-paper-plane"></i>&nbsp; Let's Talk</p>
+      <h1 class="display reveal">Start your <span class="text-gradient">project today.</span></h1>
+      <p class="subtitle reveal reveal-delay-1" style="max-width:520px;margin:16px auto 0;">We respond within 24 hours. Tell us about your project and we'll get back to you with a free, no-obligation quote.</p>
+    </div>
+  </section>
+
+  <hr class="divider-gold">
+
+  <!-- ── CONTACT MAIN ───────────────────────────────────────── -->
+  <section class="section-pad">
+    <div class="container contact-grid">
+
+      <!-- Left: Contact Info -->
+      <div class="reveal-left">
+        <p class="section-tag" style="margin-bottom:20px;">Reach Us Directly</p>
+        <h2 class="headline" style="margin-bottom:16px;">We'd love to <span class="text-gradient">hear from you.</span></h2>
+        <p style="color:var(--text-2);margin-bottom:36px;line-height:1.8;">Whether you have a clear brief or just a vague idea — bring it to us. We'll help you shape it into something extraordinary.</p>
+
+        <div class="contact-methods">
+
+          <!-- Email -->
+          <a href="mailto:toneandtrace@gmail.com" class="glass-card contact-card">
+            <div class="c-icon c-icon-gold"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <span class="c-label">Email Us</span>
+              <span class="c-value">toneandtrace@gmail.com</span>
+            </div>
+          </a>
+
+          <!-- Instagram -->
+          <a href="https://instagram.com/tone_and_trace" target="_blank" rel="noopener" class="glass-card contact-card">
+            <div class="c-icon c-icon-teal"><i class="fa-brands fa-instagram"></i></div>
+            <div>
+              <span class="c-label">Instagram</span>
+              <span class="c-value">@tone_and_trace</span>
+            </div>
+          </a>
+
+          <!-- WhatsApp 1 -->
+          <a href="https://wa.me/916385035049" target="_blank" rel="noopener" class="glass-card contact-card">
+            <div class="c-icon c-icon-green"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <span class="c-label">WhatsApp / Call</span>
+              <span class="c-value">+91 63850 35049</span>
+            </div>
+          </a>
+
+          <!-- WhatsApp 2 -->
+          <a href="https://wa.me/918610216155" target="_blank" rel="noopener" class="glass-card contact-card">
+            <div class="c-icon c-icon-amber"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <span class="c-label">Alternate Number</span>
+              <span class="c-value">+91 86102 16155</span>
+            </div>
+          </a>
+
+        </div>
+
+        <!-- Response time badge -->
+        <div style="display:inline-flex;align-items:center;gap:12px;background:rgba(34,197,94,0.06);border:1px solid rgba(34,197,94,0.18);border-radius:50px;padding:12px 24px;margin-top:32px;">
+          <span style="width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px #22c55e;animation:blink 2s infinite;flex-shrink:0;"></span>
+          <span style="font-size:0.85rem;color:#4ade80;font-weight:600;">We typically respond within 24 hours</span>
+        </div>
+      </div>
+
+      <!-- Right: Contact Form -->
+      <div class="contact-form-wrap reveal-right">
+        <h3>Send Us a <span class="text-gradient">Message</span></h3>
+        <p class="form-sub">Fill out the form and we'll get back to you with a tailored quote.</p>
+
+        <form id="contact-form" novalidate>
+          <input type="hidden" name="access_key" value="910957d0-8e59-4df6-bac3-c333ca4882de">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-name">Your Name</label>
+              <input type="text" id="cf-name" name="name" placeholder="Ramesh Kumar" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Email Address</label>
+              <input type="email" id="cf-email" name="email" placeholder="you@example.com" required autocomplete="email">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-phone">Phone / WhatsApp</label>
+              <input type="tel" id="cf-phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="cf-service">Service Needed</label>
+              <select id="cf-service" name="service">
+                <option value="">— Select a service —</option>
+                <option value="web-dev">Custom Web Development</option>
+                <option value="uiux">UI/UX Design</option>
+                <option value="invitation">Digital Wedding Invitation</option>
+                <option value="personal-portfolio">Personal Portfolio</option>
+                <option value="other">Other / Not Sure Yet</option>
+              </select>
+            </div>
+          </div>
+
+
+
+          <div class="form-group">
+            <label for="cf-message">Tell Us About Your Project</label>
+            <textarea id="cf-message" name="message" placeholder="Describe your business, what you need, your timeline, and any specific requirements or ideas..." required></textarea>
+          </div>
+
+          <button type="submit" id="cf-submit" class="btn btn-gold btn-block btn-lg">
+            <span>Send Message</span><i class="fa-solid fa-paper-plane"></i>
+          </button>
+
+          <div id="form-success" class="success-message hidden">
+            <i class="fa-solid fa-circle-check"></i>
+            Your message has been received! We'll be in touch within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand"><img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace"><p>We are a passionate team turning brands into digital experiences that people remember.</p><div class="footer-socials"><a href="mailto:toneandtrace@gmail.com" class="footer-social-btn"><i class="fa-solid fa-envelope"></i></a><a href="https://instagram.com/tone_and_trace" target="_blank" rel="noopener" class="footer-social-btn"><i class="fa-brands fa-instagram"></i></a><a href="https://wa.me/916385035049" target="_blank" rel="noopener" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i></a></div></div>
+        <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="motive.html">Why We Exist</a></li><li><a href="process.html">Our Process</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html#web-dev">Web Development</a></li><li><a href="services.html#uiux">UI/UX Design</a></li><li><a href="services.html#invitations">Digital Invitations</a></li><li><a href="services.html#personal-portfolios">Personal Portfolios</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:toneandtrace@gmail.com">toneandtrace@gmail.com</a></li><li><a href="tel:+916385035049">+91 63850 35049</a></li><li><a href="tel:+918610216155">+91 86102 16155</a></li><li><a href="https://instagram.com/tone_and_trace" target="_blank" rel="noopener">@tone_and_trace</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 ToneAndTrace. All rights reserved.</p><div class="footer-bottom-links"><a href="motive.html">Our Mission</a><a href="process.html">Process</a><a href="contact.html">Contact</a></div></div>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>

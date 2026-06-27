@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — ToneAndTrace</title>
+  <meta name="description" content="Explore ToneAndTrace's premium services: custom web development, professional UI/UX design, and beautiful digital wedding invitations at the best price.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+  <style>
+    /* Services page specific overrides */
+    .service-block-visual { aspect-ratio: 4/3; }
+  </style>
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- ── NAVIGATION ─────────────────────────────────────────── -->
+  <nav class="site-nav" role="navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo"><img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace"></a>
+      <div class="nav-links">
+        <a href="index.html"    class="nav-link">Home</a>
+        <a href="about.html"   class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="motive.html"  class="nav-link">Why We Exist</a>
+        <a href="process.html" class="nav-link">Process</a>
+      </div>
+      <a href="contact.html" class="btn btn-gold nav-cta"><span>Get a Quote</span><i class="fa-solid fa-arrow-right"></i></a>
+      <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-overlay"></div>
+  <div class="mobile-menu">
+    <a href="index.html"    class="nav-link">Home</a>
+    <a href="about.html"   class="nav-link">About</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="motive.html"  class="nav-link">Why We Exist</a>
+    <a href="process.html" class="nav-link">Process</a>
+    <a href="contact.html" class="btn btn-gold" style="margin-top:12px;">Get a Quote</a>
+  </div>
+
+  <!-- ── PAGE HERO ──────────────────────────────────────────── -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i>
+        <span class="text-gold">Services</span>
+      </div>
+      <p class="section-tag" style="justify-content:center;"><i class="fa-solid fa-layer-group"></i>&nbsp; What We Offer</p>
+      <h1 class="display page-hero-title reveal">
+        Premium <span class="text-gradient">Digital Services</span>
+      </h1>
+      <p class="subtitle page-hero-sub reveal reveal-delay-1">Three focused service lines. One promise — premium quality at the best price, every single time.</p>
+    </div>
+  </section>
+
+  <!-- ── BRAND BANNER ───────────────────────────────────────── -->
+  <div class="brand-banner reveal">
+    <div class="container">
+      <div class="brand-banner-inner">
+        <img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace Logo Banner">
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider-gold">
+
+  <!-- ── SERVICES DETAILED ─────────────────────────────────── -->
+  <section class="section-pad">
+    <div class="container">
+
+      <!-- Service 1: Web Development -->
+      <div id="web-dev" class="service-block">
+        <div class="service-block-info reveal-left">
+          <p class="section-tag"><i class="fa-solid fa-code"></i>&nbsp; Service 01</p>
+          <h2 class="headline" style="margin-bottom:20px;">Custom Web<br><span class="text-gradient">Development</span></h2>
+          <p>We build fast, responsive, and beautiful custom websites tailored precisely to your brand and business goals. From a single landing page to a full corporate portal — we handle everything from scratch using clean, modern code.</p>
+          <ul class="feature-list">
+            <li><i class="fa-solid fa-circle-check"></i> 100% Custom-coded — no templates or page builders</li>
+            <li><i class="fa-solid fa-circle-check"></i> Lightning-fast load times & Core Web Vitals optimized</li>
+            <li><i class="fa-solid fa-circle-check"></i> Fully responsive — mobile, tablet, and desktop</li>
+            <li><i class="fa-solid fa-circle-check"></i> On-page SEO setup for Google discoverability</li>
+            <li><i class="fa-solid fa-circle-check"></i> Clean, maintainable code with full hand-over</li>
+            <li><i class="fa-solid fa-circle-check"></i> Best price guaranteed — no hidden charges</li>
+          </ul>
+          <div style="display:flex;gap:16px;flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-gold"><span>Get Web Dev Quote</span><i class="fa-solid fa-arrow-right"></i></a>
+            <a href="process.html" class="btn btn-outline">See Our Process</a>
+          </div>
+        </div>
+        <div class="service-block-visual reveal-right">
+          <img src="assets/portfolio-web.webp" width="1200" height="896" loading="lazy" alt="Custom Web Development Portfolio Mockup">
+        </div>
+      </div>
+
+      <!-- Service 2: UI/UX Design -->
+      <div id="uiux" class="service-block reverse">
+        <div class="service-block-info reveal-right">
+          <p class="section-tag"><i class="fa-solid fa-pen-ruler"></i>&nbsp; Service 02</p>
+          <h2 class="headline" style="margin-bottom:20px;">UI/UX <span class="text-gradient">Design</span></h2>
+          <p>Great products are defined by great experiences. We design intuitive, visually stunning user interfaces that your customers will love to use. Our UX-first approach ensures every design decision is rooted in real user needs and business outcomes.</p>
+          <ul class="feature-list">
+            <li><i class="fa-solid fa-circle-check"></i> User research & persona mapping</li>
+            <li><i class="fa-solid fa-circle-check"></i> Low & high-fidelity wireframing</li>
+            <li><i class="fa-solid fa-circle-check"></i> Interactive Figma prototypes</li>
+            <li><i class="fa-solid fa-circle-check"></i> Design systems & component libraries</li>
+            <li><i class="fa-solid fa-circle-check"></i> Mobile app & web dashboard design</li>
+            <li><i class="fa-solid fa-circle-check"></i> Accessibility & usability audits</li>
+          </ul>
+          <div style="display:flex;gap:16px;flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-gold"><span>Get UI/UX Quote</span><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-block-visual reveal-left">
+          <img src="assets/uiux-mockup.webp" width="1200" height="896" loading="lazy" alt="UI/UX Design Mockup on Monitor and Laptop">
+        </div>
+      </div>
+
+      <!-- Service 3: Digital Wedding Invitations -->
+      <div id="invitations" class="service-block">
+        <div class="service-block-info reveal-left">
+          <p class="section-tag"><i class="fa-solid fa-envelope-open-text"></i>&nbsp; Service 03</p>
+          <h2 class="headline" style="margin-bottom:20px;">Digital Wedding <span class="text-gradient">Invitations</span></h2>
+          <p>Step into the future of invitations. We create elegant, animated digital wedding invitation websites that are easily shared as a link via WhatsApp, Instagram, or any social media — instantly reaching your entire guest list without a single envelope.</p>
+          <ul class="feature-list">
+            <li><i class="fa-solid fa-circle-check"></i> Shareable link — works on any device, any platform</li>
+            <li><i class="fa-solid fa-circle-check"></i> Animated entry with cinematic reveal effects</li>
+            <li><i class="fa-solid fa-circle-check"></i> Live countdown timer to the wedding day</li>
+            <li><i class="fa-solid fa-circle-check"></i> Interactive RSVP form with instant notifications</li>
+            <li><i class="fa-solid fa-circle-check"></i> Google Maps venue integration</li>
+            <li><i class="fa-solid fa-circle-check"></i> Custom background music & event schedule</li>
+          </ul>
+          <div style="display:flex;gap:16px;flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-gold"><span>Order an Invitation</span><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-block-visual reveal-right">
+          <img src="assets/wedding-invite.webp" width="896" height="1200" loading="lazy" alt="Digital Wedding Invitation Mockup on Phone">
+        </div>
+      </div>
+
+      <!-- Service 4: Personal Portfolios -->
+      <div id="personal-portfolios" class="service-block reverse">
+        <div class="service-block-info reveal-right">
+          <p class="section-tag"><i class="fa-solid fa-user-tie"></i>&nbsp; Service 04</p>
+          <h2 class="headline" style="margin-bottom:20px;">Personal <span class="text-gradient">Portfolios</span></h2>
+          <p>Your digital resume should be as unique as you are. We build custom portfolio websites for individuals, freelancers, and professionals. Choose your design language — Professional, Attractive, or Creative — and let us build a personal hub that stands out.</p>
+          <ul class="feature-list">
+            <li><i class="fa-solid fa-circle-check"></i> <strong>Professional Style:</strong> Clean, minimal layout for corporate and executive roles</li>
+            <li><i class="fa-solid fa-circle-check"></i> <strong>Attractive Style:</strong> Modern gradients, glassmorphism, and sleek micro-animations</li>
+            <li><i class="fa-solid fa-circle-check"></i> <strong>Creative Style:</strong> High-end layouts, unique navigation, and immersive animations</li>
+            <li><i class="fa-solid fa-circle-check"></i> Downloadable interactive PDF resume integration</li>
+            <li><i class="fa-solid fa-circle-check"></i> Custom project showcase & experience timeline</li>
+            <li><i class="fa-solid fa-circle-check"></i> Dynamic contact & collaboration inquiry form</li>
+          </ul>
+          <div style="display:flex;gap:16px;flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-gold"><span>Get a Portfolio Quote</span><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-block-visual reveal-left">
+          <img src="assets/uiux-mockup.webp" width="1200" height="896" loading="lazy" alt="Personal Portfolio Showcase Mockup">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── PRICE GUARANTEE BADGE ──────────────────────────────── -->
+  <div class="cta-banner">
+    <div class="container">
+      <div style="display:inline-flex;align-items:center;gap:16px;background:rgba(201,168,76,0.08);border:1px solid var(--border-gold);padding:20px 32px;border-radius:50px;margin-bottom:32px;" class="reveal">
+        <i class="fa-solid fa-medal text-gold" style="font-size:1.8rem;"></i>
+        <span class="caption text-gold">Best Price Guarantee — Always</span>
+      </div>
+      <h2 class="headline reveal">Affordable <span class="text-gradient">doesn't mean cheap.</span></h2>
+      <p class="subtitle reveal reveal-delay-1">We believe great design and development shouldn't cost a fortune. Our pricing is transparent, competitive, and tailored to fit your budget — while delivering premium, professional results every time.</p>
+      <div class="cta-actions reveal reveal-delay-2">
+        <a href="contact.html" class="btn btn-gold btn-lg"><span>Get a Free Quote</span><i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand"><img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace"><p>We are a passionate team turning brands into digital experiences that people remember.</p><div class="footer-socials"><a href="mailto:toneandtrace@gmail.com" class="footer-social-btn"><i class="fa-solid fa-envelope"></i></a><a href="https://instagram.com/tone_and_trace" target="_blank" rel="noopener" class="footer-social-btn"><i class="fa-brands fa-instagram"></i></a><a href="https://wa.me/916385035049" target="_blank" rel="noopener" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i></a></div></div>
+        <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="motive.html">Why We Exist</a></li><li><a href="process.html">Our Process</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html#web-dev">Web Development</a></li><li><a href="services.html#uiux">UI/UX Design</a></li><li><a href="services.html#invitations">Digital Invitations</a></li><li><a href="services.html#personal-portfolios">Personal Portfolios</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:toneandtrace@gmail.com">toneandtrace@gmail.com</a></li><li><a href="tel:+916385035049">+91 63850 35049</a></li><li><a href="tel:+918610216155">+91 86102 16155</a></li><li><a href="https://instagram.com/tone_and_trace" target="_blank" rel="noopener">@tone_and_trace</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 ToneAndTrace. All rights reserved.</p><div class="footer-bottom-links"><a href="motive.html">Our Mission</a><a href="process.html">Process</a><a href="contact.html">Contact</a></div></div>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>

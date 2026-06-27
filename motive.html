@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why We Exist — ToneAndTrace</title>
+  <meta name="description" content="The story and mission behind ToneAndTrace — why we believe every brand deserves a powerful digital presence, and why websites are vital for every business.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- ── NAVIGATION ─────────────────────────────────────────── -->
+  <nav class="site-nav" role="navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo"><img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace"></a>
+      <div class="nav-links">
+        <a href="index.html"    class="nav-link">Home</a>
+        <a href="about.html"   class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="motive.html"  class="nav-link">Why We Exist</a>
+        <a href="process.html" class="nav-link">Process</a>
+      </div>
+      <a href="contact.html" class="btn btn-gold nav-cta"><span>Get a Quote</span><i class="fa-solid fa-arrow-right"></i></a>
+      <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-overlay"></div>
+  <div class="mobile-menu">
+    <a href="index.html"    class="nav-link">Home</a>
+    <a href="about.html"   class="nav-link">About</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="motive.html"  class="nav-link">Why We Exist</a>
+    <a href="process.html" class="nav-link">Process</a>
+    <a href="contact.html" class="btn btn-gold" style="margin-top:12px;">Get a Quote</a>
+  </div>
+
+  <!-- ── MOTIVE HERO (Full-screen statement) ────────────────── -->
+  <section class="motive-hero">
+    <div class="container">
+      <div class="breadcrumb" style="margin-bottom:40px;">
+        <a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i>
+        <span class="text-gold">Why We Exist</span>
+      </div>
+      <p class="section-tag reveal" style="justify-content:center;">
+        <i class="fa-solid fa-heart"></i>&nbsp; Our Motive
+      </p>
+      <p class="motive-statement reveal reveal-delay-1">
+        We are a passionate team turning brands into
+        <em><span class="text-gradient">digital experiences</span></em>
+        that people remember.
+      </p>
+      <div style="margin-top:48px;" class="reveal reveal-delay-2">
+        <a href="contact.html" class="btn btn-gold btn-lg">
+          <span>Start Your Digital Journey</span><i class="fa-solid fa-rocket"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BRAND BANNER ───────────────────────────────────────── -->
+  <div class="brand-banner reveal">
+    <div class="container">
+      <div class="brand-banner-inner">
+        <img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace Logo Banner">
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider-gold">
+
+  <!-- ── THE PROBLEM WE SOLVE ───────────────────────────────── -->
+  <section class="section-pad" style="background:var(--bg-1);">
+    <div class="container">
+      <div class="section-header text-center">
+        <p class="section-tag">The Problem</p>
+        <h2 class="headline reveal">Millions of great businesses are <span class="text-gradient">invisible online.</span></h2>
+        <div class="ornament-line ornament-line-center"><span class="caption text-gold">The Reality</span></div>
+        <p class="subtitle reveal reveal-delay-1">In a world where every customer searches online before buying — not having a website is like having a shop with no signboard, no address, and no opening hours.</p>
+      </div>
+      <div class="problem-grid reveal">
+        <div class="problem-item">
+          <span class="big-num text-gradient">81%</span>
+          <p>of consumers research a product or business online before making a purchase or visiting in person.</p>
+        </div>
+        <div class="problem-item">
+          <span class="big-num text-gradient">75%</span>
+          <p>of people judge a company's credibility based on the quality of its website. First impressions are digital.</p>
+        </div>
+        <div class="problem-item">
+          <span class="big-num text-gradient">97%</span>
+          <p>of people search online to find local businesses. Without a website, you are simply not in the game.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider-gold">
+
+  <!-- ── OUR MISSION ────────────────────────────────────────── -->
+  <section class="section-pad">
+    <div class="container mission-block">
+      <blockquote class="mission-quote reveal-left">
+        "Every great idea deserves a great digital presence — no matter the size of the business or the budget."
+      </blockquote>
+      <div class="mission-text reveal-right">
+        <p class="section-tag">Our Mission</p>
+        <p>We founded ToneAndTrace because we saw a gap — talented, hardworking business owners who had brilliant products and services, but no meaningful way to reach the digital world. They were losing customers, opportunities, and revenue — not because they weren't good enough, but simply because they weren't visible.</p>
+        <p>Our mission is to change that. We make it our personal responsibility to ensure that every client we work with walks away with a digital presence that is not only beautiful and functional — but that genuinely works for their business, drives growth, and reflects the quality of what they offer.</p>
+        <p>We do this with honesty, passion, and the best price in the market. Because we believe that when businesses succeed, communities thrive.</p>
+        <a href="about.html" class="btn btn-outline" style="margin-top:8px;">Meet Our Team <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider-gold">
+
+  <!-- ── WHY WEBSITES MATTER (Detailed) ───────────────────── -->
+  <section class="section-pad" style="background:var(--bg-1);">
+    <div class="container">
+      <div class="section-header text-center">
+        <p class="section-tag">Why It Matters</p>
+        <h2 class="headline reveal">A website is the most powerful <span class="text-gradient">asset</span> your business can own.</h2>
+        <div class="ornament-line ornament-line-center"><span class="caption text-gold">For Every Type of Business</span></div>
+      </div>
+      <div class="why-cards-grid">
+
+        <!-- For Startups -->
+        <div class="glass-card why-detail-card reveal" data-tilt>
+          <span class="wd-icon">🚀</span>
+          <h3>For Startups</h3>
+          <p>A website is your 24/7 pitch deck to investors, your first employee to customers, and your brand identity to the world — all in one. It establishes credibility before you've even had your first meeting.</p>
+          <p>Without it, you are asking people to trust a business they can't verify. With it, you are open for business, globally, around the clock.</p>
+          <div class="tag-list">
+            <span class="tag">Investor Credibility</span>
+            <span class="tag">24/7 Presence</span>
+            <span class="tag">Brand Identity</span>
+            <span class="tag">Lead Generation</span>
+          </div>
+        </div>
+
+        <!-- For Organizations -->
+        <div class="glass-card why-detail-card reveal reveal-delay-1" data-tilt>
+          <span class="wd-icon">🏛️</span>
+          <h3>For Organizations</h3>
+          <p>Whether you're a non-profit, a club, or a community group — a website centralizes your mission and makes it impossible for supporters to miss. Manage events, collect donations, and communicate updates — all from one trusted hub you fully own and control.</p>
+          <p>Social media accounts can be suspended. A website belongs to you, forever.</p>
+          <div class="tag-list">
+            <span class="tag">Event Management</span>
+            <span class="tag">Member Portal</span>
+            <span class="tag">Donations</span>
+            <span class="tag">Communication</span>
+          </div>
+        </div>
+
+        <!-- For Shops -->
+        <div class="glass-card why-detail-card reveal reveal-delay-2" data-tilt>
+          <span class="wd-icon">🏪</span>
+          <h3>For Shops & Local Businesses</h3>
+          <p>Customers search "best shop near me" thousands of times a day. A website puts you on Google Maps, in local search results, and in front of the exact customer who is ready to buy — before they find your competitor.</p>
+          <p>Showcase your products, display real reviews, share your hours, and drive genuine foot traffic and phone calls directly to your store.</p>
+          <div class="tag-list">
+            <span class="tag">Google Discovery</span>
+            <span class="tag">Product Showcase</span>
+            <span class="tag">Customer Reviews</span>
+            <span class="tag">Drive Foot Traffic</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand"><img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace"><p>We are a passionate team turning brands into digital experiences that people remember.</p><div class="footer-socials"><a href="mailto:toneandtrace@gmail.com" class="footer-social-btn"><i class="fa-solid fa-envelope"></i></a><a href="https://instagram.com/tone_and_trace" target="_blank" rel="noopener" class="footer-social-btn"><i class="fa-brands fa-instagram"></i></a><a href="https://wa.me/916385035049" target="_blank" rel="noopener" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i></a></div></div>
+        <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="motive.html">Why We Exist</a></li><li><a href="process.html">Our Process</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html#web-dev">Web Development</a></li><li><a href="services.html#uiux">UI/UX Design</a></li><li><a href="services.html#invitations">Digital Invitations</a></li><li><a href="services.html#personal-portfolios">Personal Portfolios</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:toneandtrace@gmail.com">toneandtrace@gmail.com</a></li><li><a href="tel:+916385035049">+91 63850 35049</a></li><li><a href="tel:+918610216155">+91 86102 16155</a></li><li><a href="https://instagram.com/tone_and_trace" target="_blank" rel="noopener">@tone_and_trace</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 ToneAndTrace. All rights reserved.</p><div class="footer-bottom-links"><a href="motive.html">Our Mission</a><a href="process.html">Process</a><a href="contact.html">Contact</a></div></div>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>

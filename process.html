@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Process — ToneAndTrace</title>
+  <meta name="description" content="Discover how ToneAndTrace works — our transparent 5-step process from discovery call to launch and handover, designed to deliver results on time.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+  <style>
+    /* ── Process Page Alternating Timeline ── */
+    .proc-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      position: relative;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .proc-list::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 28px;
+      bottom: 28px;
+      width: 1px;
+      background: linear-gradient(to bottom, transparent, var(--border-gold), var(--gold), var(--border-gold), transparent);
+      transform: translateX(-50%);
+    }
+    .proc-step {
+      display: grid;
+      grid-template-columns: 1fr 56px 1fr;
+      gap: 32px;
+      align-items: center;
+      padding: 28px 0;
+    }
+    .proc-step-box {
+      background: var(--bg-1);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 36px 32px;
+      transition: var(--t-med);
+    }
+    .proc-step-box:hover {
+      border-color: var(--border-gold);
+      box-shadow: var(--shadow-gold);
+      transform: translateY(-3px);
+    }
+    .proc-step-box .step-emoji {
+      font-size: 2rem;
+      margin-bottom: 16px;
+      display: block;
+    }
+    .proc-step-box h3 {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+    .proc-step-box p {
+      font-size: 0.9rem;
+      color: var(--text-2);
+      line-height: 1.7;
+    }
+    .proc-node {
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: var(--bg-0);
+      border: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--gold);
+      box-shadow: 0 0 16px rgba(201,168,76,0.35);
+      flex-shrink: 0;
+      z-index: 2;
+      justify-self: center;
+    }
+    .proc-empty { visibility: hidden; }
+
+    @media (max-width: 768px) {
+      .proc-list::before { left: 27px; }
+      .proc-step { grid-template-columns: 56px 1fr; gap: 20px; }
+      .proc-empty { display: none; }
+      .proc-step:nth-child(even) .proc-node { order: 0; }
+      .proc-step:nth-child(even) .proc-step-box { order: 1; }
+      .proc-step:nth-child(even) .proc-empty { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- ── NAVIGATION ─────────────────────────────────────────── -->
+  <nav class="site-nav" role="navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo"><img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace"></a>
+      <div class="nav-links">
+        <a href="index.html"    class="nav-link">Home</a>
+        <a href="about.html"   class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="motive.html"  class="nav-link">Why We Exist</a>
+        <a href="process.html" class="nav-link">Process</a>
+      </div>
+      <a href="contact.html" class="btn btn-gold nav-cta"><span>Get a Quote</span><i class="fa-solid fa-arrow-right"></i></a>
+      <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-overlay"></div>
+  <div class="mobile-menu">
+    <a href="index.html"    class="nav-link">Home</a>
+    <a href="about.html"   class="nav-link">About</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="motive.html"  class="nav-link">Why We Exist</a>
+    <a href="process.html" class="nav-link">Process</a>
+    <a href="contact.html" class="btn btn-gold" style="margin-top:12px;">Get a Quote</a>
+  </div>
+
+  <!-- ── PAGE HERO ──────────────────────────────────────────── -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i>
+        <span class="text-gold">Process</span>
+      </div>
+      <p class="section-tag" style="justify-content:center;"><i class="fa-solid fa-diagram-project"></i>&nbsp; How We Work</p>
+      <h1 class="display page-hero-title reveal">
+        From your brief to <span class="text-gradient">digital reality.</span>
+      </h1>
+      <p class="subtitle page-hero-sub reveal reveal-delay-1">A transparent, collaborative, 5-step process designed to deliver exceptional results — on time, every time.</p>
+    </div>
+  </section>
+
+  <!-- ── BRAND BANNER ───────────────────────────────────────── -->
+  <div class="brand-banner reveal">
+    <div class="container">
+      <div class="brand-banner-inner">
+        <img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace Logo Banner">
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider-gold">
+
+  <!-- ── PROCESS TIMELINE ───────────────────────────────────── -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="proc-list">
+
+        <!-- Step 1 — left -->
+        <div class="proc-step">
+          <div class="proc-step-box reveal-left">
+            <span class="step-emoji">🤝</span>
+            <h3>Discovery Call</h3>
+            <p>We begin every project with an in-depth conversation. We want to understand your business, your goals, your target audience, and what success looks like for you. No assumptions — just deep listening and smart questions.</p>
+          </div>
+          <div class="proc-node reveal">1</div>
+          <div class="proc-empty" aria-hidden="true"></div>
+        </div>
+
+        <!-- Step 2 — right -->
+        <div class="proc-step">
+          <div class="proc-empty" aria-hidden="true"></div>
+          <div class="proc-node reveal">2</div>
+          <div class="proc-step-box reveal-right">
+            <span class="step-emoji">🎨</span>
+            <h3>Design & Concept</h3>
+            <p>Based on our discovery, we sketch wireframes, define the visual direction, select the color palette and typography, and build a design concept. You'll review and approve every stage before a single line of code is written.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 — left -->
+        <div class="proc-step">
+          <div class="proc-step-box reveal-left">
+            <span class="step-emoji">💻</span>
+            <h3>Build & Develop</h3>
+            <p>With approved designs in hand, our developers bring everything to life. We write clean, semantic code — optimized for speed, SEO, and responsiveness. Progress updates are shared regularly so you're always in the loop.</p>
+          </div>
+          <div class="proc-node reveal">3</div>
+          <div class="proc-empty" aria-hidden="true"></div>
+        </div>
+
+        <!-- Step 4 — right -->
+        <div class="proc-step">
+          <div class="proc-empty" aria-hidden="true"></div>
+          <div class="proc-node reveal">4</div>
+          <div class="proc-step-box reveal-right">
+            <span class="step-emoji">🔍</span>
+            <h3>Review & Refine</h3>
+            <p>We present the completed build for your review. Your feedback is our priority — we iterate until every detail is exactly as you envisioned. We don't consider it done until you're genuinely thrilled with the result.</p>
+          </div>
+        </div>
+
+        <!-- Step 5 — left -->
+        <div class="proc-step">
+          <div class="proc-step-box reveal-left">
+            <span class="step-emoji">🚀</span>
+            <h3>Launch & Hand Over</h3>
+            <p>Time to go live. We handle the final deployment, verify everything works perfectly across all devices, and then walk you through the entire project — explaining how to manage and update your new digital asset going forward.</p>
+          </div>
+          <div class="proc-node reveal">5</div>
+          <div class="proc-empty" aria-hidden="true"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider-gold">
+
+  <!-- ── PROCESS GUARANTEE ──────────────────────────────────── -->
+  <section class="section-pad" style="background:var(--bg-1);">
+    <div class="container" style="max-width:800px;">
+      <div class="process-guarantee reveal">
+        <span style="font-size:2.5rem;display:block;margin-bottom:20px;">🏅</span>
+        <h3 class="headline" style="margin-bottom:16px;">Our <span class="text-gradient">Commitment</span> to You</h3>
+        <p class="subtitle">We promise transparent communication at every step, timely delivery within agreed timelines, and a final product you'll be proud to call your own. If you're ever unhappy with our work, we'll refine it — no arguments, no extra charges.</p>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand"><img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace"><p>We are a passionate team turning brands into digital experiences that people remember.</p><div class="footer-socials"><a href="mailto:toneandtrace@gmail.com" class="footer-social-btn"><i class="fa-solid fa-envelope"></i></a><a href="https://instagram.com/tone_and_trace" target="_blank" rel="noopener" class="footer-social-btn"><i class="fa-brands fa-instagram"></i></a><a href="https://wa.me/916385035049" target="_blank" rel="noopener" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i></a></div></div>
+        <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="motive.html">Why We Exist</a></li><li><a href="process.html">Our Process</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html#web-dev">Web Development</a></li><li><a href="services.html#uiux">UI/UX Design</a></li><li><a href="services.html#invitations">Digital Invitations</a></li><li><a href="services.html#personal-portfolios">Personal Portfolios</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:toneandtrace@gmail.com">toneandtrace@gmail.com</a></li><li><a href="tel:+916385035049">+91 63850 35049</a></li><li><a href="tel:+918610216155">+91 86102 16155</a></li><li><a href="https://instagram.com/tone_and_trace" target="_blank" rel="noopener">@tone_and_trace</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 ToneAndTrace. All rights reserved.</p><div class="footer-bottom-links"><a href="motive.html">Our Mission</a><a href="process.html">Process</a><a href="contact.html">Contact</a></div></div>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>

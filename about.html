@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — ToneAndTrace</title>
+  <meta name="description" content="Meet the passionate team behind ToneAndTrace — a digital studio dedicated to turning every brand into an experience people remember.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- ── NAVIGATION ─────────────────────────────────────────── -->
+  <nav class="site-nav" role="navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo"><img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace"></a>
+      <div class="nav-links">
+        <a href="index.html"    class="nav-link">Home</a>
+        <a href="about.html"   class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="motive.html"  class="nav-link">Why We Exist</a>
+        <a href="process.html" class="nav-link">Process</a>
+      </div>
+      <a href="contact.html" class="btn btn-gold nav-cta"><span>Get a Quote</span><i class="fa-solid fa-arrow-right"></i></a>
+      <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-overlay"></div>
+  <div class="mobile-menu">
+    <a href="index.html"    class="nav-link">Home</a>
+    <a href="about.html"   class="nav-link">About</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="motive.html"  class="nav-link">Why We Exist</a>
+    <a href="process.html" class="nav-link">Process</a>
+    <a href="contact.html" class="btn btn-gold" style="margin-top:12px;">Get a Quote</a>
+  </div>
+
+  <!-- ── PAGE HERO ──────────────────────────────────────────── -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span class="text-gold">About Us</span>
+      </div>
+      <p class="section-tag" style="justify-content:center;"><i class="fa-solid fa-users"></i>&nbsp; Our Story</p>
+      <h1 class="display page-hero-title reveal">
+        We are <span class="text-gradient">ToneAndTrace</span>
+      </h1>
+      <p class="subtitle page-hero-sub reveal reveal-delay-1">A passionate team of designers and developers turning brands into digital experiences that people remember.</p>
+    </div>
+  </section>
+
+  <!-- ── BRAND BANNER ───────────────────────────────────────── -->
+  <div class="brand-banner reveal">
+    <div class="container">
+      <div class="brand-banner-inner">
+        <img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace Logo Banner">
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider-gold">
+
+  <!-- ── OUR STORY ──────────────────────────────────────────── -->
+  <section class="section-pad">
+    <div class="container about-story">
+      <div class="about-story-img reveal-left">
+        <img src="assets/about-team.webp" width="1200" height="896" loading="lazy" alt="The ToneAndTrace team at work in their creative studio">
+      </div>
+      <div class="about-story-text reveal-right">
+        <p class="section-tag">Who We Are</p>
+        <h2 class="headline" style="margin-bottom:24px;">Passionate people.<br><span class="text-gradient">Purposeful work.</span></h2>
+        <p class="lead">"We started ToneAndTrace with a simple belief — every brand, big or small, deserves a powerful and beautiful digital presence."</p>
+        <p>We are a young, driven team of creative professionals — web developers, UI/UX designers, and digital strategists — who came together with a shared mission: to make world-class digital design accessible to every business in India and beyond.</p>
+        <p>From the moment a client shares their vision with us, we treat it like our own. We listen deeply, design thoughtfully, and build relentlessly — until we deliver something truly remarkable. No shortcuts, no templates, no compromise.</p>
+        <div style="margin-top:8px;">
+          <a href="motive.html" class="btn btn-outline">Read Our Full Mission <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider-gold">
+
+  <!-- ── CORE VALUES ────────────────────────────────────────── -->
+  <section class="section-pad" style="background: var(--bg-1);">
+    <div class="container">
+      <div class="section-header text-center">
+        <p class="section-tag">What Drives Us</p>
+        <h2 class="headline reveal">Our Core <span class="text-gradient">Values</span></h2>
+        <div class="ornament-line ornament-line-center"><span class="caption text-gold">The Principles We Live By</span></div>
+      </div>
+      <div class="values-grid">
+        <div class="glass-card value-card reveal" data-tilt>
+          <span class="value-icon">✨</span>
+          <h3>Creativity</h3>
+          <p>We approach every project as a blank canvas — exploring bold ideas, challenging conventions, and crafting solutions that stand out in a crowded digital world.</p>
+        </div>
+        <div class="glass-card value-card reveal reveal-delay-1" data-tilt>
+          <span class="value-icon">🤝</span>
+          <h3>Integrity</h3>
+          <p>Transparency is non-negotiable. We communicate clearly, deliver on our promises, and always prioritize what's right for the client — not what's easiest for us.</p>
+        </div>
+        <div class="glass-card value-card reveal reveal-delay-2" data-tilt>
+          <span class="value-icon">🎯</span>
+          <h3>Precision</h3>
+          <p>Details matter. From pixel-perfect layouts to clean, performant code — we obsess over quality at every level to deliver work that truly lasts.</p>
+        </div>
+        <div class="glass-card value-card reveal reveal-delay-3" data-tilt>
+          <span class="value-icon">🔥</span>
+          <h3>Passion</h3>
+          <p>This isn't just work for us — it's our craft. We bring genuine enthusiasm and energy to every project, because we believe that passion is what separates good from great.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="assets/logo.webp" width="1024" height="558" loading="lazy" alt="ToneAndTrace">
+          <p>We are a passionate team turning brands into digital experiences that people remember.</p>
+          <div class="footer-socials">
+            <a href="mailto:toneandtrace@gmail.com" class="footer-social-btn"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://instagram.com/tone_and_trace" target="_blank" rel="noopener" class="footer-social-btn"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/916385035049" target="_blank" rel="noopener" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="motive.html">Why We Exist</a></li><li><a href="process.html">Our Process</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html#web-dev">Web Development</a></li><li><a href="services.html#uiux">UI/UX Design</a></li><li><a href="services.html#invitations">Digital Invitations</a></li><li><a href="services.html#personal-portfolios">Personal Portfolios</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:toneandtrace@gmail.com">toneandtrace@gmail.com</a></li><li><a href="tel:+916385035049">+91 63850 35049</a></li><li><a href="tel:+918610216155">+91 86102 16155</a></li><li><a href="https://instagram.com/tone_and_trace" target="_blank" rel="noopener">@tone_and_trace</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ToneAndTrace. All rights reserved.</p>
+        <div class="footer-bottom-links"><a href="motive.html">Our Mission</a><a href="process.html">Process</a><a href="contact.html">Contact</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>
